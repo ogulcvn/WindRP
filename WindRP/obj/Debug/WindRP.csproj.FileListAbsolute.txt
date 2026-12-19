@@ -1,0 +1,93 @@
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.csprojAssemblyReference.cache
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.g.cs
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\App.g.cs
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.cache
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.lref
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\App.baml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.baml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.g.resources
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.pdb
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\WindRP.exe.config
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\WindRP.exe
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\WindRP.pdb
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\MaterialDesignColors.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Newtonsoft.Json.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\MaterialDesignColors.pdb
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Newtonsoft.Json.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.Properties.Resources.resources
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.csproj.GenerateResource.cache
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.csproj.CoreCompileInputs.cache
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.csproj.CopyComplete
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.exe
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\DiscordRPC.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\DiscordRPC.pdb
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\DiscordRPC.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\HtmlAgilityPack.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\HtmlAgilityPack.pdb
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\HtmlAgilityPack.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Discord.Net.Core.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Discord.Net.Rest.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Discord.Net.Webhook.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Collections.Immutable.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Interactive.Async.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Linq.Async.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Discord.Net.Core.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Discord.Net.Rest.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Discord.Net.Webhook.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Collections.Immutable.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Interactive.Async.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Linq.Async.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\WindRP.exe.manifest
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\bin\Debug\WindRP.application
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.exe.manifest
+C:\Users\OgulcanOzen.Com\source\repos\WindRP\WindRP\obj\Debug\WindRP.application
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.AssemblyReference.cache
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.SuggestedBindingRedirects.cache
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.g.cs
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\App.g.cs
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.cache
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.lref
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\App.baml
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.baml
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.g.resources
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.Properties.Resources.resources
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.GenerateResource.cache
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.CoreCompileInputs.cache
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.exe
+C:\Users\byt\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.pdb
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.AssemblyReference.cache
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.SuggestedBindingRedirects.cache
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.g.cs
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\App.g.cs
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.cache
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.lref
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\App.baml
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.baml
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.g.resources
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.Properties.Resources.resources
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.GenerateResource.cache
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.CoreCompileInputs.cache
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.exe
+C:\Users\Mehmet\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.pdb
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.AssemblyReference.cache
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.g.cs
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\App.g.cs
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.cache
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP_MarkupCompile.lref
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\App.baml
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRoleplay Launcher.baml
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.g.resources
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.Properties.Resources.resources
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.GenerateResource.cache
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.csproj.CoreCompileInputs.cache
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.exe
+C:\Users\ogulcvn\Desktop\Büyük Arşiv\Kod ve Proje Arşivi\!Projeler\Program\WindRP\WindRP\obj\Debug\WindRP.pdb

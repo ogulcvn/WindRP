@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ogulcvn\\Desktop\\B\u00FCy\u00FCk Ar\u015Fiv\\Kod ve Proje Ar\u015Fivi\\!Projeler\\Program\\WindRP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}|WindRP\\WindRP.csproj|c:\\users\\ogulcvn\\desktop\\b\u00FCy\u00FCk ar\u015Fiv\\kod ve proje ar\u015Fivi\\!projeler\\program\\windrp\\windrp\\windroleplay launcher.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}|WindRP\\WindRP.csproj|solutionrelative:windrp\\windroleplay launcher.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}|WindRP\\WindRP.csproj|C:\\Users\\ogulcvn\\Desktop\\B\u00FCy\u00FCk Ar\u015Fiv\\Kod ve Proje Ar\u015Fivi\\!Projeler\\Program\\WindRP\\windrp\\windroleplay launcher.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}|WindRP\\WindRP.csproj|solutionrelative:windrp\\windroleplay launcher.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WindRoleplay Launcher.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ogulcvn\\Desktop\\B\u00FCy\u00FCk Ar\u015Fiv\\Kod ve Proje Ar\u015Fivi\\!Projeler\\Program\\WindRP\\WindRP\\WindRoleplay Launcher.xaml.cs",
+              "RelativeDocumentMoniker": "WindRP\\WindRoleplay Launcher.xaml.cs",
+              "ToolTip": "C:\\Users\\ogulcvn\\Desktop\\B\u00FCy\u00FCk Ar\u015Fiv\\Kod ve Proje Ar\u015Fivi\\!Projeler\\Program\\WindRP\\WindRP\\WindRoleplay Launcher.xaml.cs",
+              "RelativeToolTip": "WindRP\\WindRoleplay Launcher.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T10:11:58.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WindRoleplay Launcher.xaml",
+              "DocumentMoniker": "C:\\Users\\ogulcvn\\Desktop\\B\u00FCy\u00FCk Ar\u015Fiv\\Kod ve Proje Ar\u015Fivi\\!Projeler\\Program\\WindRP\\WindRP\\WindRoleplay Launcher.xaml",
+              "RelativeDocumentMoniker": "WindRP\\WindRoleplay Launcher.xaml",
+              "ToolTip": "C:\\Users\\ogulcvn\\Desktop\\B\u00FCy\u00FCk Ar\u015Fiv\\Kod ve Proje Ar\u015Fivi\\!Projeler\\Program\\WindRP\\WindRP\\WindRoleplay Launcher.xaml",
+              "RelativeToolTip": "WindRP\\WindRoleplay Launcher.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T10:11:58.304Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

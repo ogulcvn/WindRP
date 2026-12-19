@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30225.117
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindRP", "WindRP\WindRP.csproj", "{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "WindRPSetup", "WindRPSetup\WindRPSetup.vdproj", "{7750885F-E94C-4467-9B16-E897B2C813D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE8E8EA6-74BA-4737-BDDD-1D12A8B3D7F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7750885F-E94C-4467-9B16-E897B2C813D4}.Debug|Any CPU.ActiveCfg = Debug
+		{7750885F-E94C-4467-9B16-E897B2C813D4}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC68819D-7FB2-4175-A080-8C24FFB91E26}
+	EndGlobalSection
+EndGlobal

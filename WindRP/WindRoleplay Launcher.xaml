@@ -1,0 +1,111 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WindRP"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" x:Name="WindRoleplay_Launcher" x:Class="WindRP.MainWindow"
+        mc:Ignorable="d"
+        Title="WindRoleplay Launcher" Height="467" Width="916" WindowStyle="None" ResizeMode="NoResize" MouseDown="Window_MouseDown" Closing="WindRoleplay_Launcher_Closing" Foreground="White">
+    <Window.Background>
+        <ImageBrush ImageSource="images/background.png"/>
+    </Window.Background>
+
+    <Grid Height="463" VerticalAlignment="Top" Margin="0,0,1,0">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="42*"/>
+            <ColumnDefinition Width="263*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="195*"/>
+            <RowDefinition Height="268*"/>
+            <RowDefinition Height="0*"/>
+        </Grid.RowDefinitions>
+        <materialDesign:Badged x:Name="btnBaglan1"
+  Badge="WINDRP
+"
+  BadgeColorZoneMode="Dark" Margin="570,174,0,0" FontFamily="Century Gothic" FontSize="23" Grid.Row="1" Height="76" Width="183" Grid.Column="1">
+            <Button ToolTip="WINDRP | Sunucuya ve TeamSpeak 3 adresine bağlanmak için tıkla." x:Name="btnBaglan" FontFamily="Century Gothic" FontSize="32" Height="76" Width="183" Click="BtnBaglan_Click" RenderTransformOrigin="0.5,0.5" Background="{x:Null}">
+                <Button.Foreground>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FFB6CFE1" Offset="0"/>
+                        <GradientStop Color="#FF3C6A8A" Offset="1"/>
+                    </LinearGradientBrush>
+                </Button.Foreground>
+                <Button.BorderBrush>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FFB6CFE1" Offset="0"/>
+                        <GradientStop Color="#FF3C6A8A" Offset="1"/>
+                    </LinearGradientBrush>
+                </Button.BorderBrush>
+
+                <Button.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform AngleX="-11.944"/>
+                        <RotateTransform/>
+                        <TranslateTransform X="5.289"/>
+                    </TransformGroup>
+                </Button.RenderTransform>
+                BAGLAN
+            </Button>
+        </materialDesign:Badged>
+        <Button x:Name="btnKapat"
+  Style="{StaticResource MaterialDesignFloatingActionDarkButton}"
+  ToolTip="WINDRP | Launcherı kapatmak için tıkla." Background="{x:Null}" BorderBrush="{x:Null}" Margin="749,9,-16,130" Height="Auto" Width="Auto" Click="btnKapat_Click" RenderTransformOrigin="0.685,0.638" Foreground="{x:Null}" Grid.Column="1">
+
+
+
+            <materialDesign:PackIcon
+    Kind="Close"
+    Height="35"
+    Width="35" Foreground="#DDFFFFFF" />
+        </Button>
+        <Label x:Name="lblSteamisimsonuc" Content="YUKLENIYOR" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="24,125,0,0" Width="196" RenderTransformOrigin="0.443,0.542" Background="{x:Null}" Foreground="#DDFFFFFF" FontSize="24" FontFamily="Agency FB" Height="36" Grid.Row="1" Grid.Column="1"/>
+        <Label x:Name="lblSteamisim" Content="HOSGELDINIZ : " HorizontalAlignment="Left" Margin="35,126,0,0" VerticalAlignment="Top" Foreground="#DDFFFFFF" FontFamily="Agency FB" FontSize="24" Grid.Row="1" Height="34" Width="176" Grid.ColumnSpan="2"/>
+        <Image HorizontalAlignment="Left" Height="70" Margin="607,81,0,0" VerticalAlignment="Top" Width="180" Source="images/kaçkişi.png" RenderTransformOrigin="0.5,0.5" Grid.Column="1">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="0.207"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="0.121"/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+
+
+
+        <Label x:Name="lblKacKisi" Content="0" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="736,104,0,0" Width="40" RenderTransformOrigin="1.108,0.542" Foreground="#DDFFFFFF" FontFamily="Impact" FontSize="17" Height="26" Grid.Column="1"/>
+        <Image HorizontalAlignment="Left" Height="110" Margin="-1,-1,0,0" VerticalAlignment="Top" Width="103" Source="images/windrp logo.png"/>
+        <Image HorizontalAlignment="Left" Height="100" VerticalAlignment="Top" Width="100"/>
+        <Image HorizontalAlignment="Left" Height="52" Margin="617,66,0,0" VerticalAlignment="Top" Width="170" Source="images/sunucudurumu.png" Grid.Column="1"/>
+        <materialDesign:PackIcon x:Name="icoDurum" Kind="CheckboxBlankCircle" Height="26" Width="32" Margin="736,72,0,0" RenderTransformOrigin="0.5,0.5" Grid.Column="1" />
+        <Image x:Name="imgWindrphosgeldiniz" HorizontalAlignment="Left" Height="186" Margin="-15,158,0,0" VerticalAlignment="Top" Width="352" Source="images/TEXTT.png" Grid.RowSpan="2" Grid.ColumnSpan="2"/>
+
+
+        <Button x:Name="btnGuncelle"
+    Style="{StaticResource MaterialDesignRaisedButton}"
+    ToolTip="WINDRP | Verileri Güncelle" Margin="628,135,13,28" Background="#FF007EFF" BorderBrush="#FF007EFF" Height="Auto" FontFamily="NeoSans" FontSize="12" Click="btnGuncelle_Click" Grid.Column="1">
+            YENILE
+        </Button>
+        <Label x:Name="lblWebDuyuru" Content="Duyurular Yükleniliyor" HorizontalAlignment="Left" Margin="81,103,0,0" VerticalAlignment="Top" Height="310" Width="618" Background="{x:Null}" Foreground="#DDFFFFFF" FontFamily="Century Gothic " FontSize="16" Grid.RowSpan="2" Grid.ColumnSpan="2"/>
+        <Button x:Name="btnAnasaya" Content="Ana Sayfa" HorizontalAlignment="Left" Margin="134,14,0,0" VerticalAlignment="Top" Width="156" BorderBrush="{x:Null}" Background="{x:Null}" Foreground="#DD00AEFF" Height="33" FontFamily="Century Gothic" FontSize="22" Click="btnAnasaya_Click" Grid.Column="1"/>
+        <Button x:Name="btnDuyurular" Content="Duyurular" HorizontalAlignment="Left" Margin="304,14,0,0" VerticalAlignment="Top" Width="156" BorderBrush="{x:Null}" Background="{x:Null}" Foreground="#DDFFFFFF" Height="33" FontFamily="Century Gothic" FontSize="22" Click="btnDuyurular_Click" Grid.Column="1"/>
+        <Image x:Name="imgDuyurularCerceve" HorizontalAlignment="Left" Height="386" Margin="40,61,0,0" VerticalAlignment="Top" Width="876" Source="images/duyurular çerçeve.png" Grid.RowSpan="2" RenderTransformOrigin="0.5,0.5" Grid.ColumnSpan="2">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="0.13"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+
+
+
+
+    </Grid>
+
+</Window>
